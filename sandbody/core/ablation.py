@@ -1,6 +1,6 @@
-from metrics import regression_metrics as calc_metrics
-from plotting import plot_ablation
-from dataset import read_csv
+from sandbody.core.metrics import regression_metrics as calc_metrics
+from sandbody.core.plotting import plot_ablation
+from sandbody.data.dataset import read_csv
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import GradientBoostingRegressor

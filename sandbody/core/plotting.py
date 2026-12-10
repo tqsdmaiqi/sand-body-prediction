@@ -1,4 +1,4 @@
-from metrics import regression_metrics as plot_metrics
+from sandbody.core.metrics import regression_metrics as plot_metrics
 from pathlib import Path
 import matplotlib
 

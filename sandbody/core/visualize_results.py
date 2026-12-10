@@ -1,6 +1,7 @@
 """Compare Petrel predictions; display <4 m as zero and cap >18 m."""
 
 from pathlib import Path
+from sandbody.core.config import PROJECT_ROOT
 import argparse
 import numpy as np
 import pandas as pd
@@ -11,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--show", action="store_true", help="Open the figure window")
     args = parser.parse_args()
-    root = Path(__file__).resolve().parent
+    root = PROJECT_ROOT
     files = [
         ("coarse_grid_sand_thickness_scattered_data", "BRT prediction"),
         (

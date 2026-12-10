@@ -1,4 +1,4 @@
-from dataset import read_csv
+from sandbody.data.dataset import read_csv
 import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler

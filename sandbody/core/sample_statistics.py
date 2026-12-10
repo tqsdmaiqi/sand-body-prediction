@@ -1,4 +1,4 @@
-from dataset import read_csv
+from sandbody.data.dataset import read_csv
 
 
 def describe_group(data, group):

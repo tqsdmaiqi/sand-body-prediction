@@ -3,7 +3,11 @@ __pycache__/
 *.py[cod]
 
 # 数据（不纳入版本库）
-data/
+/data/
 
 # 运行产物
 outputs/
+
+# Model checkpoints (keep directory placeholder)
+checkpoints/*
+!checkpoints/.gitkeep

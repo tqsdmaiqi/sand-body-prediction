@@ -1,5 +1,5 @@
 from pathlib import Path
-from dataset import read_csv
+from sandbody.data.dataset import read_csv
 import matplotlib
 
 matplotlib.use("Agg")

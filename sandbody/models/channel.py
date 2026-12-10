@@ -1,7 +1,7 @@
-from metrics import regression_metrics as calc_metrics
-from plotting import plot_scatter, plot_morphology
+from sandbody.core.metrics import regression_metrics as calc_metrics
+from sandbody.core.plotting import plot_scatter, plot_morphology
 from pathlib import Path
-from dataset import read_csv
+from sandbody.data.dataset import read_csv
 import math
 from dataclasses import dataclass
 from typing import Any

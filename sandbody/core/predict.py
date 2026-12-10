@@ -1,13 +1,14 @@
 """Generate two Petrel scattered-data maps from measured wells and seismic attributes."""
 
 from pathlib import Path
+from sandbody.core.config import PROJECT_ROOT
 import argparse
 import numpy as np
 import pandas as pd
 from scipy.spatial import cKDTree
 from sklearn.ensemble import GradientBoostingRegressor
-from config import load_config
-from channel import (
+from sandbody.core.config import load_config
+from sandbody.models.channel import (
     load_channel_data,
     calculate_channel_distance,
     calculate_channel_weights_for_points,
@@ -17,7 +18,7 @@ from channel import (
 
 
 def main():
-    root = Path(__file__).resolve().parent
+    root = PROJECT_ROOT
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--attributes",
@@ -109,6 +110,7 @@ def main():
         if not np.isfinite(values).all() or (values[:, 2] < 0).any():
             raise ValueError("Invalid prediction values")
         output = root / "outputs" / name
+        output.parent.mkdir(parents=True, exist_ok=True)
         temporary = output.with_suffix(".tmp")
         with temporary.open("w", encoding="utf-8") as stream:
             stream.write(header)

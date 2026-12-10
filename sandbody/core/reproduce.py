@@ -2,11 +2,11 @@ import numpy as np
 import pandas as pd
 from scipy.spatial import cKDTree
 from sklearn.ensemble import GradientBoostingRegressor
-from dataset import read_csv
-from sampling import prepare_samples, generate_samples
-from train import make_arrays
-from metrics import regression_metrics
-from channel import (load_channel_data, calculate_channel_distance,
+from sandbody.data.dataset import read_csv
+from sandbody.data.sampling import prepare_samples, generate_samples
+from sandbody.models.train import make_arrays
+from sandbody.core.metrics import regression_metrics
+from sandbody.models.channel import (load_channel_data, calculate_channel_distance,
                      calculate_channel_weights_for_points, build_channel_targets,
                      apply_channel_soft_constraint)
 
